@@ -1,5 +1,5 @@
 ## Region  
-GT1S3B: #signal >=1, #base ==3, mSFOS=true  
+GT1S3B: #signal lepton >=1, #baseline lepton ==3, mSFOS=true  
 
 ## Commands  
 ### login.icepp.jp  
