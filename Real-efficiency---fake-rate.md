@@ -1,5 +1,3 @@
-# About real efficiency, fake rate  
-
 ## Region  
 GT1S3B: #signal >=1, #base ==3, mSFOS=true  
 
